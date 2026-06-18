@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Gradient animation */
+@keyframes gradientMove {
+  0% {
+    transform: translateX(-40%);
+  }
+  100% {
+    transform: translateX(40%);
+  }
+}
+
+/* Stars */
+.star-layer::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #06b6d4; /* Tailwind bg-cyan-500 */
+  box-shadow:
+    100px 200px #06b6d4,
+    300px 400px #06b6d4,
+    500px 100px #06b6d4,
+    700px 300px #06b6d4,
+    900px 150px #06b6d4,
+    1100px 350px #06b6d4,
+    1300px 250px #06b6d4,
+    1500px 100px #06b6d4;
+  animation: starMove 20s linear infinite;
+}
+
+@keyframes starMove {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-1000px);
+  }
+}
