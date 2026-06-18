@@ -139,7 +139,7 @@ const Home = () => {
             </div>
 
             <h1 className={`text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight mb-3 transition-all duration-700 delay-200 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
-              Hi, I'm Malik Bahawal
+              Hi, I'm Bahawal Jahangir
             </h1>
 
             <h2 className={`text-2xl sm:text-3xl font-bold text-slate-500 mb-6 transition-all duration-700 delay-300 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}>
